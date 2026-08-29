@@ -453,56 +453,6 @@ After uploading an image, a processed/resized version should appear in the confi
 
 ---
 
-# 📸 Project Screenshots
-
-Screenshots can be added to demonstrate the actual implementation.
-
-## S3 Input
-
-```markdown
-![S3 Input](screenshots/s3-input.png)
-```
-
-## Uploaded Image
-
-```markdown
-![Uploaded Image](screenshots/uploaded-image.png)
-```
-
-## Lambda Function
-
-```markdown
-![AWS Lambda](screenshots/lambda.png)
-```
-
-## Lambda Execution
-
-```markdown
-![Lambda Execution](screenshots/lambda-execution.png)
-```
-
-## Resized Output
-
-```markdown
-![Resized Output](screenshots/s3-output.png)
-```
-
-## CloudWatch Logs
-
-```markdown
-![CloudWatch](screenshots/cloudwatch.png)
-```
-
-## Architecture
-
-```markdown
-![Architecture](screenshots/architecture.png)
-```
-
-> Before uploading screenshots, make sure they do not contain AWS access keys, secret keys, passwords, account credentials, private information, or other sensitive data.
-
----
-
 # 💻 Technology Stack
 
 ## Programming Language
